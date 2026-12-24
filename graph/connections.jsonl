@@ -1,0 +1,14 @@
+{"from": "github:Amarel-Taylor-Scott/caltrack/README.md#notes--limits", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/README.md#on-device--local-llm-hook-optional", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/README.md#shorthand-you-can-log", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack/__init__.py", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack/analytics.py", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack/cli.py", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack/coach.py", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack/model.py", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack/parse.py", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/caltrack/skills.py", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/examples", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/examples/workouts.jsonl", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/caltrack/tests", "to": "github:Amarel-Taylor-Scott/caltrack", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

@@ -1,0 +1,32 @@
+# caltrack
+
+> Track calisthenics progress from the CLI: shorthand logging, volume/PRs/streaks, skill-progression ladders, optional on-device-LLM coaching. Pure stdlib. Track your calisthenics progress from the command line.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Shorthand you can log](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/README.md#shorthand-you-can-log): caltrack add parses everyday notation, no model needed:
+- [On-device / local LLM hook (optional)](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/README.md#on-device--local-llm-hook-optional): Everything above runs with no model. The natural-language enhancements are a single callable away, the contract is just str -> str, so anything works: an on-device model on a
+- [Notes & limits](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/README.md#notes--limits): Skill ladders are conventional defaults (a sensible progression, matched by keywords in your exercise names), not medical or coaching advice.
+
+## Parts
+
+- [caltrack/__init__.py](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/caltrack/__init__.py): caltrack, a calisthenics progress tracker with a pluggable on-device-LLM hook. File caltrack/__init__.py.
+- [analytics.py](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/caltrack/analytics.py): Progress analytics over a workout log: volume, PRs, streaks, skill ladders. File caltrack/analytics.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/caltrack/cli.py): caltrack CLI, log calisthenics workouts and track progress. File caltrack/cli.py.
+- [coach.py](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/caltrack/coach.py): Coaching summaries, deterministic by default, on-device-LLM-augmentable. File caltrack/coach.py.
+- [model.py](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/caltrack/model.py): Data model + JSONL persistence for calisthenics workout entries. File caltrack/model.py.
+- [parse.py](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/caltrack/parse.py): Deterministic parser for calisthenics shorthand. File caltrack/parse.py.
+- [skills.py](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/caltrack/skills.py): Built-in calisthenics skill-progression ladders. File caltrack/skills.py.
+
+## Data and settings
+
+- [workouts.jsonl](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/examples/workouts.jsonl): Data file examples/workouts.jsonl of caltrack. 8 lines. Fields: date, exercise, sets, reps, bodyweight.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/caltrack/blob/main/graph/connections.jsonl): what belongs to what
